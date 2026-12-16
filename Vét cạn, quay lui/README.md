@@ -17,7 +17,12 @@ Thực nghiệm đo thời gian và số phép toán cơ bản của 3 giải th
 
 ## Yêu cầu và biên dịch
 
-1. **Trình biên dịch C++17 trở lên** (do dùng `std::filesystem`):
+1. **Python 3 và thư viện vẽ biểu đồ**:
+
+```bash
+pip install matplotlib
+
+2. **Trình biên dịch C++17 trở lên**:
 
 ```bash
 g++ -O2 -std=c++17 main.cpp -o nqueens

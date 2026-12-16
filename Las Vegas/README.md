@@ -17,7 +17,12 @@ Thực nghiệm so sánh thời gian và số phép toán cơ bản giữa giả
 
 ## Yêu cầu và biên dịch
 
-1. **Trình biên dịch C++17 trở lên** (do dùng `std::filesystem`):
+1. **Python 3 và thư viện vẽ biểu đồ** (để xuất biểu đồ tự động từ `plot.py`):
 
 ```bash
-g++ -O2 -std=c++17 main.cpp -o nqueens_lv
+pip install matplotlib
+
+2. **Trình biên dịch C++17 trở lên** (do dùng `std::filesystem`):
+
+```bash
+g++ -O2 -std=c++17 main.cpp -o nqueens_lv && .\nqueens_lv.exe
