@@ -22,7 +22,7 @@ Thực nghiệm so sánh thời gian và số phép toán cơ bản giữa giả
 ```bash
 pip install matplotlib
 
-2. **Trình biên dịch C++17 trở lên** (do dùng `std::filesystem`):
+2. **Trình biên dịch C++17 trở lên**:
 
 ```bash
 g++ -O2 -std=c++17 main.cpp -o nqueens_lv && .\nqueens_lv.exe
