@@ -25,4 +25,4 @@ pip install matplotlib
 2. **Trình biên dịch C++17 trở lên**:
 
 ```bash
-g++ -O2 -std=c++17 main.cpp -o subset_sum
+g++ -O2 -std=c++17 main.cpp -o subset_sum && .\subset_sum.exe
