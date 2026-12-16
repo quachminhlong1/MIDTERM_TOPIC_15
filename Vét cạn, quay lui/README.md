@@ -22,6 +22,8 @@ Thực nghiệm đo thời gian và số phép toán cơ bản của 3 giải th
 ```bash
 pip install matplotlib
 
+```
+
 2. **Trình biên dịch C++17 trở lên**:
 
 ```bash

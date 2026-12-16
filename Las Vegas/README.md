@@ -22,6 +22,8 @@ Thực nghiệm so sánh thời gian và số phép toán cơ bản giữa giả
 ```bash
 pip install matplotlib
 
+```
+ 
 2. **Trình biên dịch C++17 trở lên**:
 
 ```bash
