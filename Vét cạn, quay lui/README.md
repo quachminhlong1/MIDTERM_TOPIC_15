@@ -17,7 +17,7 @@ Thực nghiệm đo thời gian và số phép toán cơ bản của 3 giải th
 
 ## Yêu cầu và biên dịch
 
-1. **Python 3 và thư viện vẽ biểu đồ**:
+1. **Python 3 và thư viện vẽ biểu đồ** (để xuất biểu đồ tự động từ `plot.py`):
 
 ```bash
 pip install matplotlib
